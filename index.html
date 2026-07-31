@@ -556,6 +556,15 @@
     // ----- Босс (с точным текстом поздравления) -----
     const bossTexture = new THREE.TextureLoader().load('data:image/jpeg;base64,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');
     bossTexture.colorSpace = THREE.SRGBColorSpace;
+    const bossSkyboxTexture = new THREE.TextureLoader().load('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABgQEhUSDxgVExUaGRgcIzsmIyAgI0gzNis7VUtaWFRLUlFeaodzXmSAZVFSdqB3gIyQl5mXW3GmsqWTsIeUl5L/2wBDARkaGiMfI0UmJkWSYVJhkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpL/wAARCABAAEADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDaNwoz+6TI9QKy77W2t22pBAT6FagvbyKB2Dv82fujrWRczC4w6rtH61CbZVkXZtduZ8Dy4o8f3ARn9ahGrXJPBH5n/GqGOOKVK05miXFM04tTuTIOnAzzmrY164BGbe2x3+Q/41kqGAG3oetW7aMOuSPQVLk3uNRSNNdXlZ2QwQZH+x/9ennVJAPuWufQof8AGqBCQyL5gJc9Pw71Hviabc33ehFK4mYjsXYsxJJ5JNORiDjk5phpVJBBHUc1QE+0inIm7pU8qjGQueM9adbxjPTBPaixQkAw209DWhZIWkEaDIzkmqs8YibBUlgM4Fa+lRCOLftAG3JOaUkBk3cytqjls7UygFI0lqUVYw5kc/MG7etUp5nnuZJUOdzZwafY7GvR5jhAB/Ee9FhGfnNLmmClxTEbFqwkt0PoMVLGAJVx61mWdx5JKN909/Sr4l5BxkeoquhaNW9ETunAJI6ilvJTb6ROc8ldo/HioYn8xQxXjuTVXVrg3O23i5RPnOD1qGDMRWINTKomBxw4GfrR5COzbHIK9dw4pYY3jnTI4J6jpVEEDoseFGd3fNLGoaNz3BH+f5VGSScnqaVHZM7TjNNIAxk1a+17Y4xFGI9q4bnO4+tVmb5QCuCP1poOeCad7AXGv5pFCFgF9BxmnM4VlZdxc9TgYqG3hWWQksRGg3O2O1SXN1I0flLhIuyf5/nUtBfUfvADeYwOcZAqW08rGJOjcbVPNZoYjIB69antZjE+5QN2evpRYbdz/9k=');
+    bossSkyboxTexture.colorSpace = THREE.SRGBColorSpace;
+    let bossSkybox = null;
+
+    function createBossSkybox() {
+      const material = new THREE.MeshBasicMaterial({ map: bossSkyboxTexture, side: THREE.BackSide });
+      bossSkybox = new THREE.Mesh(new THREE.BoxGeometry(160, 160, 160), material);
+      scene.add(bossSkybox);
+    }
 
     function resetCameraPose(position, target) {
       camera.position.copy(position);
@@ -622,6 +631,7 @@
       targets = [];
       if (graveMesh) { scene.remove(graveMesh); graveMesh = null; }
       if (state.bossMesh) { scene.remove(state.bossMesh); state.bossMesh = null; }
+      if (bossSkybox) { scene.remove(bossSkybox); bossSkybox = null; }
     }
 
     function startBossFight() {
@@ -632,6 +642,7 @@
 
       clearSceneKeepEssentials();
       createEnvironment(60);
+      createBossSkybox();
 
       // Камера: смотрит вперёд, на расстоянии 25 метров, высота 4
       resetCameraPose(new THREE.Vector3(0, 4, 25), new THREE.Vector3(0, 2, -10));
